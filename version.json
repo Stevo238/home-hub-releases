@@ -1,6 +1,6 @@
 {
-    "version":  "1.218.2",
-    "notes":  "Wall countdown: once a holiday is over, the screens move on to the next one. The day after Thanksgiving now shows the Christmas look and counts down to Christmas, instead of saying 364 days until Thanksgiving.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.218.2/HomeHub.exe",
-    "sha256":  "b46bb9426bbba5e5b1617f1606490897012d7159e6ef4c285b3d19f78d4d64a1"
+    "version":  "1.219.0",
+    "notes":  "Files: new Collect button. Open a folder, tap Collect, and send the link to anyone - they can send photos and videos into that folder from their phone with no sign-in. Each person\u0027s files land in a folder with their name, and they can see and download back only what they sent. Links end on the date you pick and can be stopped under Shared.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.219.0/HomeHub.exe",
+    "sha256":  "b965a7c312ab7f6526e39eeb1b04fb51a2b50e0969da850095fccd629021baa4"
 }
