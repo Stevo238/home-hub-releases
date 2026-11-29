@@ -1,6 +1,6 @@
 {
-    "version":  "1.218.1",
-    "notes":  "Pasture: the pasture list is in name order now (Pasture 1, 2, 3 ...), not by greenness",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.218.1/HomeHub.exe",
-    "sha256":  "d3c1b3ffd71bacf292e5b51037ee8d3859a855c351bfd9ca041bdc075f16f1c6"
+    "version":  "1.218.2",
+    "notes":  "Wall countdown: once a holiday is over, the screens move on to the next one. The day after Thanksgiving now shows the Christmas look and counts down to Christmas, instead of saying 364 days until Thanksgiving.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.218.2/HomeHub.exe",
+    "sha256":  "b46bb9426bbba5e5b1617f1606490897012d7159e6ef4c285b3d19f78d4d64a1"
 }
