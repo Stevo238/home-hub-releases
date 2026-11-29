@@ -1,6 +1,6 @@
 {
-    "version":  "1.219.1",
-    "notes":  "Files: a folder with a Collect link now shows it at the top, with Copy link, Change date and Stop. Tapping Collect again gives back the same link instead of making another. Change date also works on every link in the Shared list.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.219.1/HomeHub.exe",
-    "sha256":  "5c57e76ea5063a396eb575ef4e3040e98d6cbc8541d10c826038d01146965447"
+    "version":  "1.219.2",
+    "notes":  "Files: Collect links now take any kind of file - photos, videos, PDFs and other documents - not only photos. The page people see says Send files. Programs, scripts and other files that run when opened are still turned away.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.219.2/HomeHub.exe",
+    "sha256":  "ae44bd420da4443706e853a82265234fe1489a364819cc46e52a32c441cce418"
 }
