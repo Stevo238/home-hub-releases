@@ -1,6 +1,6 @@
 {
-    "version":  "1.219.0",
-    "notes":  "Files: new Collect button. Open a folder, tap Collect, and send the link to anyone - they can send photos and videos into that folder from their phone with no sign-in. Each person\u0027s files land in a folder with their name, and they can see and download back only what they sent. Links end on the date you pick and can be stopped under Shared.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.219.0/HomeHub.exe",
-    "sha256":  "b965a7c312ab7f6526e39eeb1b04fb51a2b50e0969da850095fccd629021baa4"
+    "version":  "1.219.1",
+    "notes":  "Files: a folder with a Collect link now shows it at the top, with Copy link, Change date and Stop. Tapping Collect again gives back the same link instead of making another. Change date also works on every link in the Shared list.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.219.1/HomeHub.exe",
+    "sha256":  "5c57e76ea5063a396eb575ef4e3040e98d6cbc8541d10c826038d01146965447"
 }
