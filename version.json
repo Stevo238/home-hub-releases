@@ -1,6 +1,6 @@
 {
-    "version":  "1.219.2",
-    "notes":  "Files: Collect links now take any kind of file - photos, videos, PDFs and other documents - not only photos. The page people see says Send files. Programs, scripts and other files that run when opened are still turned away.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.219.2/HomeHub.exe",
-    "sha256":  "ae44bd420da4443706e853a82265234fe1489a364819cc46e52a32c441cce418"
+    "version":  "1.220.0",
+    "notes":  "Mud room Leave page: a TiberVac button starts the dog room robot vacuum on your way out (tap again while it is cleaning to send it home). Also fixed: the trash line no longer says tomorrow when the calendar has no trash day coming.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.220.0/HomeHub.exe",
+    "sha256":  "c3e459e28ab18539db278a852638d36728e5d2d97888d1b8358ea06006304dbe"
 }
