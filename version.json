@@ -1,6 +1,6 @@
 {
-    "version":  "1.220.0",
-    "notes":  "Mud room Leave page: a TiberVac button starts the dog room robot vacuum on your way out (tap again while it is cleaning to send it home). Also fixed: the trash line no longer says tomorrow when the calendar has no trash day coming.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.220.0/HomeHub.exe",
-    "sha256":  "c3e459e28ab18539db278a852638d36728e5d2d97888d1b8358ea06006304dbe"
+    "version":  "1.220.1",
+    "notes":  "Trash chore: if the cans never get checked off, the chore now clears itself at the nightly reset after pickup day instead of sitting on the board all week.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.220.1/HomeHub.exe",
+    "sha256":  "b4010687ad64d576b1dee6b93734bf1b8c62b8ea35cfd8216f3217b0abcff230"
 }
