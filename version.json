@@ -1,6 +1,6 @@
 {
-    "version":  "1.223.0",
-    "notes":  "Offline maps in the Library: Maryland, Virginia, Delaware, Pennsylvania and West Virginia down to street level, kept on our own server. Open Library, then Offline maps. Pinch to zoom, and use the target button to show where you are.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.223.0/HomeHub.exe",
-    "sha256":  "bc7e3b18a3aa26e7fe2d6357fd1c95bf3cecde347c4701e5d53e38e58f3059ea"
+    "version":  "1.223.1",
+    "notes":  "Fix: the offline maps showed a blank map when opened at the hub\u0027s secure address. They now draw.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.223.1/HomeHub.exe",
+    "sha256":  "b1cd921ecef39249e9aed57ab6ac3eec40c21e903f9e79f5a7bafec550a16c3f"
 }
