@@ -1,6 +1,6 @@
 {
-    "version":  "1.220.2",
-    "notes":  "Sky: satellite pictures can be pinched, dragged and double-tapped to zoom on a phone",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.220.2/HomeHub.exe",
-    "sha256":  "8750fc48c11a6c791f7c20590577914adf93b798a24dc7c81c4e4760c1bcd7c4"
+    "version":  "1.221.0",
+    "notes":  "New Library tile on the home page: Wikipedia, medical, first aid, repair, vet, gardening and cooking references kept on our own server, so they still work when the internet is out. Open it from the hub at home or away.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.221.0/HomeHub.exe",
+    "sha256":  "b36996525eca62a9173d142416aa82d74e0f752297b655858cae652e75875f7b"
 }
