@@ -1,6 +1,6 @@
 {
-    "version":  "1.221.0",
-    "notes":  "New Library tile on the home page: Wikipedia, medical, first aid, repair, vet, gardening and cooking references kept on our own server, so they still work when the internet is out. Open it from the hub at home or away.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.221.0/HomeHub.exe",
-    "sha256":  "b36996525eca62a9173d142416aa82d74e0f752297b655858cae652e75875f7b"
+    "version":  "1.222.0",
+    "notes":  "The Library now has its own page in the hub\u0027s look: books grouped by topic, and one search box that searches every book at once. Tapping a book or a search result opens it in the reader.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.222.0/HomeHub.exe",
+    "sha256":  "b5c74353938576ff53b223524ba3618276d5d9ab5e629c5d1f7833a9bcd637ad"
 }
