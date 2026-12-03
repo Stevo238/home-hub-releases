@@ -1,6 +1,6 @@
 {
-    "version":  "1.220.1",
-    "notes":  "Trash chore: if the cans never get checked off, the chore now clears itself at the nightly reset after pickup day instead of sitting on the board all week.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.220.1/HomeHub.exe",
-    "sha256":  "b4010687ad64d576b1dee6b93734bf1b8c62b8ea35cfd8216f3217b0abcff230"
+    "version":  "1.220.2",
+    "notes":  "Sky: satellite pictures can be pinched, dragged and double-tapped to zoom on a phone",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.220.2/HomeHub.exe",
+    "sha256":  "8750fc48c11a6c791f7c20590577914adf93b798a24dc7c81c4e4760c1bcd7c4"
 }
