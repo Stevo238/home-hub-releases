@@ -1,6 +1,6 @@
 {
-    "version":  "1.223.1",
-    "notes":  "Fix: the offline maps showed a blank map when opened at the hub\u0027s secure address. They now draw.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.223.1/HomeHub.exe",
-    "sha256":  "b1cd921ecef39249e9aed57ab6ac3eec40c21e903f9e79f5a7bafec550a16c3f"
+    "version":  "1.224.0",
+    "notes":  "Stack Health now shows the two backup batteries (LiTime 24 V packs): charge, charging or in use, volts and temperature. Amber under 30 percent, red under 10 percent.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.224.0/HomeHub.exe",
+    "sha256":  "e11d45523e4416c125d1c2ad9f13db46ff05d3ee3fd39903215e55b85621f932"
 }
