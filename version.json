@@ -1,6 +1,6 @@
 {
-    "version":  "1.225.0",
-    "notes":  "Files: the viewer now moves through every file in the folder - swipe, arrow buttons or arrow keys - with a \u00273 of 12\u0027 count.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.225.0/HomeHub.exe",
-    "sha256":  "48ec4bff21f139c58dc29bc2bddd6e37b07c222b9624cfb4093bf629747a0d02"
+    "version":  "1.226.0",
+    "notes":  "The Kia Sorento is on the hub. The home page has a Sorento card (doors locked or unlocked, fuel and range, hybrid battery, 12V battery, and when the car last reported). Stack Health shows the car in Power and batteries and watches its 12V battery: amber under 60 percent or if the car goes quiet for 3 days, red with a phone alert under 40 percent.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.226.0/HomeHub.exe",
+    "sha256":  "4db6afe3e40eae06240d2aa111fbca9f183fa5d4a6a32988485d39270f7bb526"
 }
