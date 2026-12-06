@@ -1,6 +1,6 @@
 {
-    "version":  "1.224.0",
-    "notes":  "Stack Health now shows the two backup batteries (LiTime 24 V packs): charge, charging or in use, volts and temperature. Amber under 30 percent, red under 10 percent.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.224.0/HomeHub.exe",
-    "sha256":  "e11d45523e4416c125d1c2ad9f13db46ff05d3ee3fd39903215e55b85621f932"
+    "version":  "1.225.0",
+    "notes":  "Files: the viewer now moves through every file in the folder - swipe, arrow buttons or arrow keys - with a \u00273 of 12\u0027 count.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.225.0/HomeHub.exe",
+    "sha256":  "48ec4bff21f139c58dc29bc2bddd6e37b07c222b9624cfb4093bf629747a0d02"
 }
