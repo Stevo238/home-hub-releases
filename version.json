@@ -1,6 +1,6 @@
 {
-    "version":  "1.226.0",
-    "notes":  "The Kia Sorento is on the hub. The home page has a Sorento card (doors locked or unlocked, fuel and range, hybrid battery, 12V battery, and when the car last reported). Stack Health shows the car in Power and batteries and watches its 12V battery: amber under 60 percent or if the car goes quiet for 3 days, red with a phone alert under 40 percent.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.226.0/HomeHub.exe",
-    "sha256":  "4db6afe3e40eae06240d2aa111fbca9f183fa5d4a6a32988485d39270f7bb526"
+    "version":  "1.226.1",
+    "notes":  "Trail Cameras is working again. Browning rebuilt its photo site on December 7 and the hub\u0027s hourly check had been failing since; the hub now reads the new site, and the photos from the last five days fill in on the next check. Also: the System image row on Stack Health now reads the real last image from Windows Backup (it moved to the Backup USB drive) instead of an old folder on D:.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.226.1/HomeHub.exe",
+    "sha256":  "99cfc83b7a153e1e152bec6422799e888fed7a069458e7697a7abfaf5944b285"
 }
