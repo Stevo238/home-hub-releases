@@ -1,6 +1,6 @@
 {
-    "version":  "1.226.1",
-    "notes":  "Trail Cameras is working again. Browning rebuilt its photo site on December 7 and the hub\u0027s hourly check had been failing since; the hub now reads the new site, and the photos from the last five days fill in on the next check. Also: the System image row on Stack Health now reads the real last image from Windows Backup (it moved to the Backup USB drive) instead of an old folder on D:.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.226.1/HomeHub.exe",
-    "sha256":  "99cfc83b7a153e1e152bec6422799e888fed7a069458e7697a7abfaf5944b285"
+    "version":  "1.227.0",
+    "notes":  "New Music page: play the family\u0027s own songs from the shared Music folder, album by album, on your phone or computer. Play all, shuffle, repeat, lock-screen controls, and a Cast button when a Chromecast-type speaker or TV is in reach.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.227.0/HomeHub.exe",
+    "sha256":  "151a4b3001194c13ca7936585894cb030d891caaed96204b66cd5a4d2eac9624"
 }
