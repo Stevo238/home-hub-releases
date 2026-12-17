@@ -1,6 +1,6 @@
 {
-    "version":  "1.228.0",
-    "notes":  "Music page: a volume slider under the player buttons. It remembers where you left it.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.228.0/HomeHub.exe",
-    "sha256":  "01c239acd36ad2a0f95827c15cfc1b8ef05c83bf635c704a9883d3fbe74e17db"
+    "version":  "1.229.0",
+    "notes":  "Round-Up 3D: drive the farm, open gates and bring the herd in. The first Round-Up is still there.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.229.0/HomeHub.exe",
+    "sha256":  "ec70900168db1be3585af8dd0d30df4059b098befa666bcf0b9c7dc9a81f2309"
 }
