@@ -1,6 +1,6 @@
 {
-    "version":  "1.229.0",
-    "notes":  "Round-Up 3D: drive the farm, open gates and bring the herd in. The first Round-Up is still there.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.229.0/HomeHub.exe",
-    "sha256":  "ec70900168db1be3585af8dd0d30df4059b098befa666bcf0b9c7dc9a81f2309"
+    "version":  "1.229.1",
+    "notes":  "Round-Up 3D: simple picture for phones, and it recovers by itself if the phone\u0027s graphics quit. Link from the first Round-Up.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.229.1/HomeHub.exe",
+    "sha256":  "9daa40942edc3c230e133b7145099866649ddcf47106d11b10a680e3fa847b05"
 }
