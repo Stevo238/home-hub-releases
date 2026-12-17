@@ -1,6 +1,6 @@
 {
-    "version":  "1.230.0",
-    "notes":  "Round-Up 3D: mow the fields with the Kubota and bush hog, black F-250, squared-up corral with the chute, wood and wire fences where they really are, far fewer trees.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.230.0/HomeHub.exe",
-    "sha256":  "2f44eb37ad02edb460e7e8876dc3128ec0c462622d62820ef48d91668d107504"
+    "version":  "1.231.0",
+    "notes":  "Round-Up 3D: clear snow with the loader, paved drives and the gravel road, your house, wood fence colors, Kubota cab, a detailed F-250, better trees, and a fix for cattle that could get stuck behind a gate.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.231.0/HomeHub.exe",
+    "sha256":  "d9195f17901da04d690d34e9bbc166c90451bda46c96c77f4a4cb7864ba7be71"
 }
