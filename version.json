@@ -1,6 +1,6 @@
 {
-    "version":  "1.232.0",
-    "notes":  "Round-Up 3D: the ground around the house (horse paddocks, run-ins, dog run, chicken run, shed, porch, trailer, round pen), tall pines and maples, and better pavement, brick and truck pictures.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.232.0/HomeHub.exe",
-    "sha256":  "dc2046dede72a90c2424692e0a5d54dacdba1f7fefbc38a0ff5567a5be40e0de"
+    "version":  "1.233.0",
+    "notes":  "Round-Up 3D: a new PC picture with real scanned surfaces, branching trees, rebuilt fences, real grass, shadows and light, plus new cattle for everyone.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.233.0/HomeHub.exe",
+    "sha256":  "7ad95ab2a0cd4a0a47002fff93f85776236a6c9d6f80ec0eff453971f96ff33b"
 }
