@@ -1,6 +1,6 @@
 {
-    "version":  "1.245.0",
-    "notes":  "Round-Up 3D: the land now runs down to the Patuxent and across to the far bank, with river fishing; furniture in the house; the chicken tractor and hay trailer.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.245.0/HomeHub.exe",
-    "sha256":  "d4a286f4ae83f7c6a965d327ce0a0b4b62e5c838a1e9600a21882233495ac12b"
+    "version":  "1.245.1",
+    "notes":  "Round-Up 3D: real windows in the house - you see the farm from inside.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.245.1/HomeHub.exe",
+    "sha256":  "d61d190c0403695494cb0c162b37cc32ee4f1d4e01595d51c0cd054ae2b33401"
 }
