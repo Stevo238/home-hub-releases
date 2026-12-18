@@ -1,6 +1,6 @@
 {
-    "version":  "1.239.0",
-    "notes":  "Round-Up 3D: whole-map pass. Switch between truck and tractor, hay shed open at the back, fences clear of the barn, nothing growing in roads, lawns have grass again, pond and streams fixed, neighbours\u0027 places are real houses, shops, barns and sheds, round well, chicken hut.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.239.0/HomeHub.exe",
-    "sha256":  "44a653f9de8b88497be0b50b80026712db3d391cb938e2494013a145e9c862b1"
+    "version":  "1.239.1",
+    "notes":  "Round-Up 3D: Pasture 1 fence is white board all the way round the north end - along the main-house driveway, one straight run down to our driveway, then round with it.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.239.1/HomeHub.exe",
+    "sha256":  "f86fe3cc9bfe37d351c8bc17e142cea0d7e9e970181ec8b1394f886a58ccb254"
 }
