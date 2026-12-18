@@ -1,6 +1,6 @@
 {
-    "version":  "1.246.0",
-    "notes":  "Round-Up 3D: round-bale feeders in the pastures, the wheelbarrow by the shed, bathrooms, laundry, bookshelves and nightstands in the house.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.246.0/HomeHub.exe",
-    "sha256":  "c097786de29630a0e69862384647ea99d978aab9930235e1044c961b8eb0172b"
+    "version":  "1.247.0",
+    "notes":  "Round-Up 3D: computer only now. Reworked models for the people, animals, truck, trailer, four-wheeler and buildings; jump; walk under the deck and up its stairs; sliding door to the porch; trails through the woods; picnic table and grills; four-wheeler front fixed.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.247.0/HomeHub.exe",
+    "sha256":  "8ea4bbce1ced773d73207220ca1bdbc219ff5d8c562ebaff88a850db72085f6c"
 }
