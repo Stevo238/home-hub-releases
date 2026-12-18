@@ -1,6 +1,6 @@
 {
-    "version":  "1.237.0",
-    "notes":  "Round-Up 3D: the main house is two stories, and the dog run has the family\u0027s one real dog.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.237.0/HomeHub.exe",
-    "sha256":  "c4bbbc14207296a9e8dbb746cdf85c31dc5c5ed34fd2ef0ceebe0529dec1b5c7"
+    "version":  "1.238.0",
+    "notes":  "Round-Up 3D: full sharpness on PCs (it was stuck at three-quarters), sharper ground and road edges, and horses rebuilt from a real side view with a photographed coat.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.238.0/HomeHub.exe",
+    "sha256":  "570f3cb6630887656c746ef29f4bcfaabe9dca19e91341699b13d32c00b6b788"
 }
