@@ -1,6 +1,6 @@
 {
-    "version":  "1.247.0",
-    "notes":  "Round-Up 3D: computer only now. Reworked models for the people, animals, truck, trailer, four-wheeler and buildings; jump; walk under the deck and up its stairs; sliding door to the porch; trails through the woods; picnic table and grills; four-wheeler front fixed.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.247.0/HomeHub.exe",
-    "sha256":  "8ea4bbce1ced773d73207220ca1bdbc219ff5d8c562ebaff88a850db72085f6c"
+    "version":  "1.248.0",
+    "notes":  "Round-Up 3D: fixes from the walk-over (deck stairs, back windows and doors, garage doors that open, fences off the roads, power lines, level gates), better ground, and things to do: records, hens and eggs, feed hay, waterers, bush-hog anywhere, morning chores, work the chute, load out, ride the fence, Tiber follows and fetches, dusk and night with headlights, calving check.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.248.0/HomeHub.exe",
+    "sha256":  "a1a2e62778d11e5c344534f024b38f1d413c8a59b3c482d944c7845180e28e39"
 }
