@@ -1,6 +1,6 @@
 {
-    "version":  "1.250.0",
-    "notes":  "Round-Up 3D: the porch and stair rails now stop you, power service wires run to the houses, the front windows of the house match the floor plan inside and out, the fence along the driveway follows the curve, the chute is the right width, the round pen has sand, the waterers sit on level pads.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.250.0/HomeHub.exe",
-    "sha256":  "ff211a7dd1085f1a7f08ae302200c22638daea39c10f5c6e6db440e824653a7c"
+    "version":  "1.251.0",
+    "notes":  "Round-Up 3D: the barn, the farmhouse and the in-laws\u0027 house rebuilt from photos. The barn is taller with its real doors and roofs, the ground behind it is corrected, and the in-laws\u0027 house has its deck (you can walk on it), sun room and cook shelter.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.251.0/HomeHub.exe",
+    "sha256":  "a85f461de3e92183d35331f294db4a2e09592bd3c55025f0c35525261a132d59"
 }
