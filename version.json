@@ -1,6 +1,6 @@
 {
-    "version":  "1.248.0",
-    "notes":  "Round-Up 3D: fixes from the walk-over (deck stairs, back windows and doors, garage doors that open, fences off the roads, power lines, level gates), better ground, and things to do: records, hens and eggs, feed hay, waterers, bush-hog anywhere, morning chores, work the chute, load out, ride the fence, Tiber follows and fetches, dusk and night with headlights, calving check.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.248.0/HomeHub.exe",
-    "sha256":  "a1a2e62778d11e5c344534f024b38f1d413c8a59b3c482d944c7845180e28e39"
+    "version":  "1.249.0",
+    "notes":  "Round-Up 3D: the real sun, moon and stars for the date and time, seasons, the rifle slung on your back, house and barn rebuilt from the measured faults (stairs, porch, windows from inside, barn and farmhouse backs), gates that sit on the ground, hay in the barn, and a long list of fixes from five reviews.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.249.0/HomeHub.exe",
+    "sha256":  "7729c722c602af9701ab7a7257543563f6673997d84e38f4590bff3c95ed73be"
 }
