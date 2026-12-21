@@ -1,6 +1,6 @@
 {
-    "version":  "1.255.3",
-    "notes":  "Security updates to two of the hub\u0027s parts. Nothing else changes.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.255.3/HomeHub.exe",
-    "sha256":  "7016ee03e8546a118d8d8ea6d735be88b834f88bb66d38826d1ecbd17f326a6f"
+    "version":  "1.256.0",
+    "notes":  "New look. The home page opens with the season\u0027s meadow photo, then anything that needs you, today, and the family. Tiles are four across with a color for each group. Clearer buttons on the other pages.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.256.0/HomeHub.exe",
+    "sha256":  "813cc0eec2971214ebf469313708a6208d587428a6820a5f7686c3ed97a2d4d1"
 }
