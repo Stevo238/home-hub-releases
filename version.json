@@ -1,6 +1,6 @@
 {
-    "version":  "1.257.0",
-    "notes":  "Kitchen wall polish: chores are never cut off, one lettering style on every page, Trail and Videos sit on the meadow, the dinner calendar starts at this week, bigger words and cameras on the House page.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.257.0/HomeHub.exe",
-    "sha256":  "6c6738ede63fc6ab646aebffcce9f7906b00b47433e55d67ba1340ae45027e45"
+    "version":  "1.257.1",
+    "notes":  "Wall screens: times read 7:19 PM and dates read Oct 12 everywhere, and a fan that is off shows an empty bar.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.257.1/HomeHub.exe",
+    "sha256":  "020727e268ca3cfdc81e6632afe7f155d64f783a499e8ac4533f76e7da8b11a5"
 }
