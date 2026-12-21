@@ -1,6 +1,6 @@
 {
-    "version":  "1.255.0",
-    "notes":  "Round-Up 3D: the house\u0027s split entry (landing between the floors, half flights up and down), softer colour, glass that reflects, coats on the dogs and hens, weathered walls, gutters, and speed work (lighter grass, shadows and woods).",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.255.0/HomeHub.exe",
-    "sha256":  "6c3fa08394379bfdea9acfabfbc5936fdd59662f076afa935dafd22783612493"
+    "version":  "1.255.1",
+    "notes":  "Security: newer picture and PDF libraries, and photos people send in through collect links are checked before the hub opens them.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.255.1/HomeHub.exe",
+    "sha256":  "384610f7929d9ce8545b917e7caf329863cc124889c78fef3eb0b338eacd2f91"
 }
