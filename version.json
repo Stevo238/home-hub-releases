@@ -1,6 +1,6 @@
 {
-    "version":  "1.255.2",
-    "notes":  "Two people filling in the same survey no longer overwrite each other. Recipes saved at the same moment are all kept. More risky file types refused on collect links. Security updates.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.255.2/HomeHub.exe",
-    "sha256":  "8d71260ccbdb85f090c85fd939f7f73d5060756e44509b112d75418f6d80ec4a"
+    "version":  "1.255.3",
+    "notes":  "Security updates to two of the hub\u0027s parts. Nothing else changes.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.255.3/HomeHub.exe",
+    "sha256":  "7016ee03e8546a118d8d8ea6d735be88b834f88bb66d38826d1ecbd17f326a6f"
 }
