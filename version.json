@@ -1,6 +1,6 @@
 {
-    "version":  "1.256.0",
-    "notes":  "New look. The home page opens with the season\u0027s meadow photo, then anything that needs you, today, and the family. Tiles are four across with a color for each group. Clearer buttons on the other pages.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.256.0/HomeHub.exe",
-    "sha256":  "813cc0eec2971214ebf469313708a6208d587428a6820a5f7686c3ed97a2d4d1"
+    "version":  "1.256.1",
+    "notes":  "The chore board and tonight\u0027s recipe page now match the new look. The wall screens are unchanged.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.256.1/HomeHub.exe",
+    "sha256":  "8619c2e34231c47a15d7c599df8c599f6e6162128765d4aa70e7eba4b4904977"
 }
