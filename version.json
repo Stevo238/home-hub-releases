@@ -1,6 +1,6 @@
 {
-    "version":  "1.255.1",
-    "notes":  "Security: newer picture and PDF libraries, and photos people send in through collect links are checked before the hub opens them.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.255.1/HomeHub.exe",
-    "sha256":  "384610f7929d9ce8545b917e7caf329863cc124889c78fef3eb0b338eacd2f91"
+    "version":  "1.255.2",
+    "notes":  "Two people filling in the same survey no longer overwrite each other. Recipes saved at the same moment are all kept. More risky file types refused on collect links. Security updates.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.255.2/HomeHub.exe",
+    "sha256":  "8d71260ccbdb85f090c85fd939f7f73d5060756e44509b112d75418f6d80ec4a"
 }
