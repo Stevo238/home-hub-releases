@@ -1,6 +1,6 @@
 {
-    "version":  "1.252.0",
-    "notes":  "Round-Up 3D graphics pass: realistic people (you and Roxann) that bend at the joints, scanned real surfaces on the buildings, and real dirt on worn ground.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.252.0/HomeHub.exe",
-    "sha256":  "9f3e8248be910194b997c1c32b1ccf94654380fcfcfaddc3730dfa2fb8b27b25"
+    "version":  "1.253.0",
+    "notes":  "Claude can now read the House Brain brief (today and the week ahead) in one look-only call, so a phone Home Screen widget can show it. Nothing changes on the hub pages.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.253.0/HomeHub.exe",
+    "sha256":  "8fe6a6a407416417a74395891606cc5d1a806293c210ac2e80f9843c84fb3c9e"
 }
