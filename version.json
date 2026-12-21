@@ -1,6 +1,6 @@
 {
-    "version":  "1.256.1",
-    "notes":  "The chore board and tonight\u0027s recipe page now match the new look. The wall screens are unchanged.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.256.1/HomeHub.exe",
-    "sha256":  "8619c2e34231c47a15d7c599df8c599f6e6162128765d4aa70e7eba4b4904977"
+    "version":  "1.257.0",
+    "notes":  "Kitchen wall polish: chores are never cut off, one lettering style on every page, Trail and Videos sit on the meadow, the dinner calendar starts at this week, bigger words and cameras on the House page.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.257.0/HomeHub.exe",
+    "sha256":  "6c6738ede63fc6ab646aebffcce9f7906b00b47433e55d67ba1340ae45027e45"
 }
