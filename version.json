@@ -1,6 +1,6 @@
 {
-    "version":  "1.253.0",
-    "notes":  "Claude can now read the House Brain brief (today and the week ahead) in one look-only call, so a phone Home Screen widget can show it. Nothing changes on the hub pages.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.253.0/HomeHub.exe",
-    "sha256":  "8fe6a6a407416417a74395891606cc5d1a806293c210ac2e80f9843c84fb3c9e"
+    "version":  "1.254.0",
+    "notes":  "House Brain reads mail and calendars through Claude\u0027s own Google connections; the Gmail MCP tile, permission and health rows are gone.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.254.0/HomeHub.exe",
+    "sha256":  "37d75dbffd2e6589ed43d9be3350b7763d73965da4f97db177f0e28b76073ad5"
 }
