@@ -1,6 +1,6 @@
 {
-    "version":  "1.258.0",
-    "notes":  "Round-Up 3D: real weather (live from the farm, or pick rain, storm, fog, snow), first-person view with a truck cab and a rifle scope, realistic walking and driving, new pastures, better light and trees.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.258.0/HomeHub.exe",
-    "sha256":  "8e9269346d58b86576a61ad89d875f88f8d3cd0a7085aae0f924d1762d524015"
+    "version":  "1.258.1",
+    "notes":  "On a computer the home page uses more of the screen: app groups pack into full rows, long lists wrap into columns, and the House cards spread across. Lists show up to 60 items. Maintenance shows the next jobs. Phones keep their layout.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.258.1/HomeHub.exe",
+    "sha256":  "b2175d9157b911cbf5e032de5b07d55299eab4bc10a3c8c17a4148a23fa7da2f"
 }
