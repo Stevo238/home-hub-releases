@@ -1,6 +1,6 @@
 {
-    "version":  "1.257.1",
-    "notes":  "Wall screens: times read 7:19 PM and dates read Oct 12 everywhere, and a fan that is off shows an empty bar.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.257.1/HomeHub.exe",
-    "sha256":  "020727e268ca3cfdc81e6632afe7f155d64f783a499e8ac4533f76e7da8b11a5"
+    "version":  "1.257.2",
+    "notes":  "Mud room screen: holiday lights hang above the page buttons, bigger fan bars, Office fills the page, clearer labels, camera date and time no longer cut off.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.257.2/HomeHub.exe",
+    "sha256":  "6765bd5cae950f17ef9544d735eaa01e79ff4a375da9426b21f9a49757990ea9"
 }
