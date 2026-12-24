@@ -1,6 +1,6 @@
 {
-    "version":  "1.258.1",
-    "notes":  "On a computer the home page uses more of the screen: app groups pack into full rows, long lists wrap into columns, and the House cards spread across. Lists show up to 60 items. Maintenance shows the next jobs. Phones keep their layout.",
-    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.258.1/HomeHub.exe",
-    "sha256":  "b2175d9157b911cbf5e032de5b07d55299eab4bc10a3c8c17a4148a23fa7da2f"
+    "version":  "1.258.2",
+    "notes":  "Connecting Claude to the hub: if Google\u0027s sign-in answer arrives twice, the sign-in now finishes instead of showing an error.",
+    "url":  "https://github.com/Stevo238/home-hub-releases/releases/download/v1.258.2/HomeHub.exe",
+    "sha256":  "84dea6a4fd310d7351c599bf3b5540fabefcbf985e23746ea149d87193ce3c49"
 }
